@@ -2,7 +2,7 @@
 
 Entorno de pentesting con **bspwm** + **Polybar** + **Kitty** + **Zsh (Powerlevel10k)** para Parrot OS. Compatible con VMware y KVM/QEMU.
 
-![Preview](assets/preview.png)
+![Preview](assets/Preview.png)
 
 ## Instalación
 
