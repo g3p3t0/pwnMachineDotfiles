@@ -71,4 +71,10 @@ if [ "$SHELL" != "$(command -v zsh)" ]; then
     chsh -s "$(command -v zsh)"
 fi
 
+# Configurar Zsh y Powerlevel10k también para el usuario root (sudo su)
+sudo chsh -s "$(command -v zsh)" root
+sudo ln -sf "$HOME/.zshrc" /root/.zshrc
+[ -f "$HOME/.p10k.zsh" ] && sudo ln -sf "$HOME/.p10k.zsh" /root/.p10k.zsh
+[ -d "$HOME/powerlevel10k" ] && sudo ln -sfn "$HOME/powerlevel10k" /root/powerlevel10k
+
 echo "[+] Instalación completada. Cierra sesión y selecciona 'bspwm' al iniciar."
